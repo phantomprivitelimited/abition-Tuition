@@ -1,0 +1,6 @@
+{
+  "name": "Ambition Tuition Classes",
+  "description": "Premier coaching and tuition classes for grades 6-12, board exams, and competitive exam foundations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
