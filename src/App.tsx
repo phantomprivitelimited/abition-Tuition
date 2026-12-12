@@ -1009,6 +1009,24 @@ export default function App() {
         </div>
       )}
 
+      {/* Mobile Floating Action Bar */}
+      <div className="md:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-slate-200 z-40 px-4 py-3 flex items-center justify-between gap-3 shadow-lg">
+        <a 
+          href="tel:+919876543210"
+          className="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-900 font-semibold text-xs rounded-xl flex items-center justify-center gap-2"
+        >
+          <Phone className="w-4 h-4 text-indigo-600" />
+          <span>Call Now</span>
+        </a>
+        <button 
+          onClick={() => setDemoModalOpen(true)}
+          className="flex-1 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs rounded-xl flex items-center justify-center gap-2 shadow-md cursor-pointer"
+        >
+          <Sparkles className="w-4 h-4" />
+          <span>Book Demo</span>
+        </button>
+      </div>
+
     </div>
   );
 }
